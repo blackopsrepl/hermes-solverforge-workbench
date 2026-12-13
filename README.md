@@ -1,4 +1,11 @@
-# SolverForge Workbench for Hermes
+# SolverForge Workbench for Hermes — deprecated
+
+> **Deprecated and archived.** SolverForge Workbench is superseded by
+> [SolverForge Studio](https://github.com/SolverForge/solverforge-studio), the
+> desktop app for planning problems that carries its four models forward. This
+> repository is archived read-only and is no longer maintained: installed
+> copies keep working but get no updates. Everything below is kept for
+> historical reference only.
 
 <p align="center"><img src="docs/assets/mascot.png" alt="The SolverForge dragon tuning a plan at a workbench while the Nous Girl checks the results" width="320"></p>
 
